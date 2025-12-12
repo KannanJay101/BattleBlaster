@@ -1,0 +1,25 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/kanna_h0c0yc0/Desktop/Unreal Engine Projects/Sep_14_2025/BattleBlasterStarterProject/Content/Maps/Level_1.umap",
+				"C:/Users/kanna_h0c0yc0/Desktop/Unreal Engine Projects/Sep_14_2025/BattleBlasterStarterProject/Content/BluePrints/BP_Tank.uasset",
+				"C:/Users/kanna_h0c0yc0/Desktop/Unreal Engine Projects/Sep_14_2025/BattleBlasterStarterProject/Content/BluePrints/BP_BattleBasterGameMode.uasset",
+				"C:/Users/kanna_h0c0yc0/Desktop/Unreal Engine Projects/Sep_14_2025/BattleBlasterStarterProject/Content/Input/IMC_Default.uasset",
+				"C:/Users/kanna_h0c0yc0/Desktop/Unreal Engine Projects/Sep_14_2025/BattleBlasterStarterProject/Content/Input/IA_Move.uasset",
+				"C:/Users/kanna_h0c0yc0/Desktop/Unreal Engine Projects/Sep_14_2025/BattleBlasterStarterProject/Content/Input/IA_Turn.uasset",
+				"C:/Users/kanna_h0c0yc0/Desktop/Unreal Engine Projects/Sep_14_2025/BattleBlasterStarterProject/Content/BluePrints/BP_Tower.uasset",
+				"C:/Users/kanna_h0c0yc0/Desktop/Unreal Engine Projects/Sep_14_2025/BattleBlasterStarterProject/Content/Input/IA_Fire.uasset",
+				"C:/Users/kanna_h0c0yc0/Desktop/Unreal Engine Projects/Sep_14_2025/BattleBlasterStarterProject/Content/BluePrints/BP_Projectile.uasset",
+				"C:/Users/kanna_h0c0yc0/Desktop/Unreal Engine Projects/Sep_14_2025/BattleBlasterStarterProject/Content/BluePrints/BP_BattleBlasterPlayerController.uasset",
+				"C:/Users/kanna_h0c0yc0/Desktop/Unreal Engine Projects/Sep_14_2025/BattleBlasterStarterProject/Content/Maps/Level_2.umap",
+				"C:/Users/kanna_h0c0yc0/Desktop/Unreal Engine Projects/Sep_14_2025/BattleBlasterStarterProject/Content/Maps/Level_3.umap",
+				"C:/Users/kanna_h0c0yc0/Desktop/Unreal Engine Projects/Sep_14_2025/BattleBlasterStarterProject/Content/BluePrints/WBP_ScreenMessage.uasset",
+				"C:/Users/kanna_h0c0yc0/Desktop/Unreal Engine Projects/Sep_14_2025/BattleBlasterStarterProject/Content/BluePrints/BP_HitCameraShake.uasset"
+			]
+		}
+	]
+}
